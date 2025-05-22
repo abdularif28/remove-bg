@@ -1,5 +1,5 @@
 import express from "express";
-import { removeBgImage } from "../controller/imageController.js";
+import { removeBgImage } from "../controller/ImageController.js";
 import upload from "../middlewares/multer.js";
 import authUser from "../middlewares/auth.js";
 
